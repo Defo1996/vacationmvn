@@ -2,7 +2,8 @@ package ru.netology.javaqa.javaqamvn.services;
 
 import ru.netology.javaqa.javaqamvn.services.VacationService;
 
-public class Main {
+public class
+Main {
     public static void main(String[] args) {
         VacationService service = new VacationService();
 
@@ -26,3 +27,4 @@ public class Main {
         System.out.println("Итого месяцев отдыха: " + result3);
     }
 }
+
